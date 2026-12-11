@@ -7,9 +7,10 @@ Writes one line of first-day craft advice to $MAKEFUN_OUTPUT_DIR/entry.txt
 
 import os
 
+# v2 hinge: spend the day-one licence to ask while ignorance is still free.
 ADVICE = (
-    "Log every command you run today \u2014 when something breaks at 5pm, "
-    "that log is the only witness you will trust."
+    "Ask the 'stupid' question today that you'd be embarrassed to ask on "
+    "day 30 \u2014 day-one ignorance is expected; day-30 ignorance is evidence."
 )
 
 
